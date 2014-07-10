@@ -66,3 +66,17 @@ Now in `res/camerapaths.json`, define your camera path. An example looks like th
   }
 ]
 ```
+
+## Fly around mode
+
+Now, this is maybe the most exciting feature of the camera controller!
+It lets you fly – can you believe it?
+
+To use it, select the layer you want to fly around in, and press 'c' on your keyboard.
+Now you can fly freely.
+
+There are many shortcuts to learn for navigating, and some more for dumping the data you obtain.
+When you have found the position you want to store, you can press 'p' to print and select the current position.
+Simply copy this, and paste it where you want it inside your `camerapaths.json`.
+
+### Shortcuts in fly around mode
