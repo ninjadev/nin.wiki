@@ -80,3 +80,16 @@ When you have found the position you want to store, you can press 'p' to print a
 Simply copy this, and paste it where you want it inside your `camerapaths.json`.
 
 ### Shortcuts in fly around mode
+
+| key       | function                      |
+|-----------|-------------------------------|
+| c         | toggle fly around mode on/off |
+| x         | reset camera rotation         |
+| a/w/s/d   | camera horizontal position    |
+| arrows    | camera pitch/yaw              |
+| q/e       | camera roll                   |
+| r/f       | camera vertical position      |
+| Z/z       | camera zoom in/out            |
+| p         | log camera position           |
+| l         | log camera lookat             |
+| mouse click on demo | lookat click target |
