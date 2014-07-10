@@ -1,4 +1,4 @@
-The camera controller in nin let's you describe camera movements declaratively, in everyone's favorite notation – JSON.
+The camera controller in nin lets you describe camera movements declaratively, in everyone's favorite notation – JSON.
 
 A layer in nin may choose to use the Camera Controller, by instantiating the CameraController with its position:
 
