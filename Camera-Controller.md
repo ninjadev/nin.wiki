@@ -1,13 +1,13 @@
 The camera controller in nin lets you describe camera movements declaratively, in everyone's favorite notation – JSON.
 
-A layer in nin may choose to use the Camera Controller, by instantiating the CameraController with its position:
+A layer in nin may choose to use the Camera Controller, by instantiating the CameraController with its type:
 
 ```
-this.cameraController = new CameraController(layer.position);
+this.cameraController = new CameraController(type);
 this.camera = this.cameraController.camera;
 ```
 
-Also remember to call the updateCamera method of the cameraController, in the layers update loop.
+Also remember to call the updateCamera method of the cameraController, in the layer's update loop.
 
 ```
 ...update(frame, relativeFrame) {
@@ -19,8 +19,8 @@ Also remember to call the updateCamera method of the cameraController, in the la
 Now in `res/camerapaths.json`, define your camera path. An example looks like this:
 
 ```
-[                                                                                                        
-  {
+{                                                                                                        
+  "BlankLayer": {
     "position": [
       {   
         "type": "spline",
@@ -64,7 +64,7 @@ Now in `res/camerapaths.json`, define your camera path. An example looks like th
       }   
     ]  
   }
-]
+}
 ```
 
 ## Fly around mode
