@@ -3,7 +3,7 @@ The camera controller in nin lets you describe camera movements declaratively, i
 A layer in nin may choose to use the Camera Controller, by instantiating the CameraController with its type:
 
 ```
-this.cameraController = new CameraController(type);
+this.cameraController = new CameraController(layer.type);
 this.camera = this.cameraController.camera;
 ```
 
@@ -19,11 +19,10 @@ Also remember to call the updateCamera method of the cameraController, in the la
 Now in `res/camerapaths.json`, define your camera path. An example looks like this:
 
 ```
-{                                                                                                        
+{
   "BlankLayer": {
     "position": [
-      {   
-        "type": "spline",
+      {
         "startFrame": 0,
         "endFrame": 500,
         "points": [
@@ -32,9 +31,8 @@ Now in `res/camerapaths.json`, define your camera path. An example looks like th
           [-546.02,521.76,970.01],
           [-27.2,112.65,-291.66]
         ]   
-      },  
-      {   
-        "type": "spline",
+      },
+      {
         "startFrame": 2000,
         "endFrame": 3000,
         "points": [
@@ -42,18 +40,16 @@ Now in `res/camerapaths.json`, define your camera path. An example looks like th
           [0, 400, 200],
           [0, 400, 500],
           [1000, 100, 1000]
-        ]   
-      }   
-    ],  
+        ]
+      }
+    ], 
     "lookAt": [
-      {   
-        "type": "point",
+      {
         "startFrame": 0,
         "endFrame": 500,
         "point": [164.98,7.58,-769.71]
-      },  
-      {   
-        "type": "spline",
+      },
+      {
         "startFrame": 1000,
         "endFrame": 2000,
         "points": [
