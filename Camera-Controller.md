@@ -71,9 +71,7 @@ It lets you fly – can you believe it?
 To use it, select the layer you want to fly around in, and press 'c' on your keyboard.
 Now you can fly freely.
 
-There are many shortcuts to learn for navigating, and some more for dumping the data you obtain.
-When you have found the position you want to store, you can press 'p' to print and select the current position.
-Simply copy this, and paste it where you want it inside your `camerapaths.json`.
+There are many shortcuts to learn for navigating – all of them are listed below:
 
 ### Shortcuts in fly around mode
 
@@ -86,6 +84,4 @@ Simply copy this, and paste it where you want it inside your `camerapaths.json`.
 | q/e       | camera roll                   |
 | r/f       | camera vertical position      |
 | Z/z       | camera zoom in/out            |
-| p         | log camera position           |
-| l         | log camera lookat             |
 | mouse click on demo | lookat click target |
